@@ -1,16 +1,22 @@
-## Hi there 👋
+# 3EZAR
 
-<!--
-**3ezarh/3ezarh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> FiveM Developer & Full-Stack Engineer
 
-Here are some ideas to get you started:
+Building game servers, web applications, Discord bots and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=lua,js,ts,react,nodejs,python,cpp,cs,html,css,mysql,git,vscode" />
+</p>
+
+## Specialties
+
+- FiveM Development
+- GTA V Multiplayer Systems
+- Discord Bots
+- Web Development
+- UI/UX Design
+- Backend APIs
+- Automation Systems
+
