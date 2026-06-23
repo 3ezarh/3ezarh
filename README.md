@@ -1,8 +1,9 @@
 # 3EZAR
 
 > FiveM Developer & Full-Stack Engineer
-> My Discord : @aslkar
 Building game servers, web applications, Discord bots and backend systems.
+
+> My Discord : @aslkar
 
 ## Tech Stack
 
